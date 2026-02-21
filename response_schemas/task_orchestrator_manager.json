@@ -1,0 +1,29 @@
+{
+  "agent_name": "Task Orchestrator Manager",
+  "agent_id": "6999fb17d3d55ea1a1fd70e0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "OrchestratorResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "task_status": { "type": "string" },
+          "current_step": { "type": "string" },
+          "total_steps": { "type": "string" },
+          "current_action": { "type": "string" },
+          "result_summary": { "type": "string" },
+          "requires_user_input": { "type": "string" },
+          "confirmation_message": { "type": "string" },
+          "extracted_data": { "type": "string" }
+        },
+        "required": ["task_status", "current_step", "total_steps", "current_action", "result_summary", "requires_user_input", "confirmation_message", "extracted_data"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

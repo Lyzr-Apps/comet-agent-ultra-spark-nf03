@@ -1,0 +1,26 @@
+{
+  "agent_name": "Task Template Agent",
+  "agent_id": "6999fb2f793564beb34c2499",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "TemplateResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "template_name": { "type": "string" },
+          "template_description": { "type": "string" },
+          "parameters": { "type": "string" },
+          "execution_status": { "type": "string" },
+          "result_summary": { "type": "string" }
+        },
+        "required": ["template_name", "template_description", "parameters", "execution_status", "result_summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

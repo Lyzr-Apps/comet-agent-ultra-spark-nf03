@@ -1,0 +1,62 @@
+{
+  "workflow_name": "Comet Browser Agent Platform",
+  "description": "A browser automation platform with a manager-subagent orchestration loop (perception-reasoning-action) and an independent task template agent.",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Task Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "task_orchestrator_manager",
+      "type": "Agent",
+      "label": "Task Orchestrator Manager",
+      "nodeCategory": "agent",
+      "agent_id": "6999fb17d3d55ea1a1fd70e0"
+    },
+    {
+      "id": "perception_agent",
+      "type": "Agent",
+      "label": "Perception Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999fada8878280b4925c08f"
+    },
+    {
+      "id": "reasoning_agent",
+      "type": "Agent",
+      "label": "Reasoning & Planning Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999fafc793564beb34c2491"
+    },
+    {
+      "id": "action_execution_agent",
+      "type": "Agent",
+      "label": "Action Execution Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999fadacc3835ec2882f386"
+    },
+    {
+      "id": "task_template_agent",
+      "type": "Agent",
+      "label": "Task Template Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999fb2f793564beb34c2499"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Task Result Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "task_orchestrator_manager" },
+    { "source": "task_orchestrator_manager", "target": "perception_agent" },
+    { "source": "task_orchestrator_manager", "target": "reasoning_agent" },
+    { "source": "task_orchestrator_manager", "target": "action_execution_agent" },
+    { "source": "input_node", "target": "task_template_agent" },
+    { "source": "task_orchestrator_manager", "target": "output_node" },
+    { "source": "task_template_agent", "target": "output_node" }
+  ]
+}

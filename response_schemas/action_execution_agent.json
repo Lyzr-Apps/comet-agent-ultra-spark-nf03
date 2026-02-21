@@ -1,0 +1,27 @@
+{
+  "agent_name": "Action Execution Agent",
+  "agent_id": "6999fadacc3835ec2882f386",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ActionResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "action_type": { "type": "string" },
+          "target_element": { "type": "string" },
+          "action_value": { "type": "string" },
+          "safety_classification": { "type": "string" },
+          "requires_confirmation": { "type": "string" },
+          "result": { "type": "string" }
+        },
+        "required": ["action_type", "target_element", "action_value", "safety_classification", "requires_confirmation", "result"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

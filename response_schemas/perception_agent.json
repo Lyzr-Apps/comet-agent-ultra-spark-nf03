@@ -1,0 +1,26 @@
+{
+  "agent_name": "Perception Agent",
+  "agent_id": "6999fada8878280b4925c08f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "PerceptionResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "page_url": { "type": "string" },
+          "page_title": { "type": "string" },
+          "elements": { "type": "string" },
+          "screenshot_description": { "type": "string" },
+          "state_summary": { "type": "string" }
+        },
+        "required": ["page_url", "page_title", "elements", "screenshot_description", "state_summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

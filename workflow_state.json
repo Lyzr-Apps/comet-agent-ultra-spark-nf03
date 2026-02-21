@@ -1,0 +1,51 @@
+{
+  "project_name": "Comet Browser Agent Platform",
+  "pattern": "manager-subagent + independent",
+  "agents": {
+    "Task Orchestrator Manager": {
+      "agent_id": "6999fb17d3d55ea1a1fd70e0",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "6999fada8878280b4925c08f",
+        "6999fafc793564beb34c2491",
+        "6999fadacc3835ec2882f386"
+      ]
+    },
+    "Perception Agent": {
+      "agent_id": "6999fada8878280b4925c08f",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "parent": "6999fb17d3d55ea1a1fd70e0"
+    },
+    "Reasoning & Planning Agent": {
+      "agent_id": "6999fafc793564beb34c2491",
+      "type": "sub-agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "parent": "6999fb17d3d55ea1a1fd70e0"
+    },
+    "Action Execution Agent": {
+      "agent_id": "6999fadacc3835ec2882f386",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "parent": "6999fb17d3d55ea1a1fd70e0"
+    },
+    "Task Template Agent": {
+      "agent_id": "6999fb2f793564beb34c2499",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  },
+  "agent_ids": [
+    "6999fb17d3d55ea1a1fd70e0",
+    "6999fada8878280b4925c08f",
+    "6999fafc793564beb34c2491",
+    "6999fadacc3835ec2882f386",
+    "6999fb2f793564beb34c2499"
+  ]
+}

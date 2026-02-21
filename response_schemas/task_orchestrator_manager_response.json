@@ -1,0 +1,28 @@
+{
+  "agent_name": "Task Orchestrator Manager",
+  "agent_id": "6999fb17d3d55ea1a1fd70e0",
+  "description": "Coordinates the perception-reasoning-action loop across sub-agents. Manages task state machine, enforces step limits, surfaces confirmation requests, and aggregates final results. Routes browser state to Reasoning Agent and action decisions to Execution Agent.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "task_status": "string",
+    "current_step": "string",
+    "total_steps": "string",
+    "current_action": "string",
+    "result_summary": "string",
+    "requires_user_input": "string",
+    "confirmation_message": "string",
+    "extracted_data": "string"
+  },
+  "example_response": {
+    "task_status": "sample string",
+    "current_step": "sample string",
+    "total_steps": "sample string",
+    "current_action": "sample string",
+    "result_summary": "sample string",
+    "requires_user_input": "sample string",
+    "confirmation_message": "sample string",
+    "extracted_data": "sample string"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "Reasoning & Planning Agent",
+  "agent_id": "6999fafc793564beb34c2491",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ReasoningResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "analysis": { "type": "string" },
+          "next_actions": { "type": "string" },
+          "status": { "type": "string" },
+          "confidence": { "type": "string" },
+          "reasoning": { "type": "string" }
+        },
+        "required": ["analysis", "next_actions", "status", "confidence", "reasoning"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

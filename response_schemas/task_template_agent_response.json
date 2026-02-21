@@ -1,0 +1,22 @@
+{
+  "agent_name": "Task Template Agent",
+  "agent_id": "6999fb2f793564beb34c2499",
+  "description": "Manages saved task templates. When user selects a template and provides parameters, re-constructs the task prompt and initiates a new orchestrated session. Handles template CRUD and parameter schema validation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "template_name": "string",
+    "template_description": "string",
+    "parameters": "string",
+    "execution_status": "string",
+    "result_summary": "string"
+  },
+  "example_response": {
+    "template_name": "sample string",
+    "template_description": "sample string",
+    "parameters": "sample string",
+    "execution_status": "sample string",
+    "result_summary": "sample string"
+  }
+}
